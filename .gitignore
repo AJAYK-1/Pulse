@@ -1,17 +1,73 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
 
-# Compiled output
-/dist
-/tmp
-/out-tsc
-/bazel-out
+# ==========================================
+# COMPILED OUTPUT / BUILD FILES
+# ==========================================
 
-# Node
-node_modules
-npm-debug.log
-yarn-error.log
+**/dist/
+**/build/
+**/out/
+**/out-tsc/
+**/tmp/
+**/temp/
+**/bazel-out/
+**/*.tsbuildinfo
 
-# IDEs and editors
+# ==========================================
+# NODE.JS / NPM
+# ==========================================
+
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# ANGULAR
+# ==========================================
+
+**/.angular/cache/
+**/.sass-cache/
+**/.angular/
+
+# ==========================================
+# TESTING / COVERAGE
+# ==========================================
+
+**/coverage/
+**/.nyc_output/
+**/test-results/
+**/playwright-report/
+**/__screenshots__/
+testem.log
+
+# ==========================================
+# ENVIRONMENT / SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+logs/
+**/logs/
+
+# ==========================================
+# IDEs AND EDITORS
+# ==========================================
+
 .idea/
 .project
 .classpath
@@ -19,27 +75,52 @@ yarn-error.log
 *.launch
 .settings/
 *.sublime-workspace
+.history/
 
-# Visual Studio Code
-.vscode
+# ==========================================
+# VISUAL STUDIO CODE
+# ==========================================
+
+.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 !.vscode/mcp.json
-.history/*
 
-# Miscellaneous
-.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
-__screenshots__/
+# ==========================================
+# SYSTEM FILES
+# ==========================================
 
-# System files
 .DS_Store
 Thumbs.db
-.env
+Desktop.ini
+
+# ==========================================
+# MISCELLANEOUS
+# ==========================================
+
+/connect.lock
+/libpeerconnection.log
+/typings/
+**/*.swp
+**/*.swo
+*.tmp
+*.temp
+
+# ==========================================
+# BACKEND GENERATED FILES
+# ==========================================
+
+**/uploads/
+**/storage/
+**/.cache/
+**/prisma/*.db-journal
+
+# ==========================================
+# DATABASE FILES
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
